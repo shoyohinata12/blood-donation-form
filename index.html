@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+       }
+       .container
+       {
+        position: relative;
+        width: 360px;
+        border: 5px dotted red;
+        padding: 30px;
+        width: 360px;
+        background-color: lightgoldenrodyellow;
+        border-radius: 10px;
+       }
+       h1{
+        text-align: center;
+        font-size-adjust: 28px;
+        color: red;
+       }
+       label{
+        display: block;
+        margin-top: 15px;
+        color: red;
+        font-weight: 800;
+       }
+       input,select{
+        padding: 10px;
+        border-radius: 10px;
+       }
+       .btn{
+       background-color:  #ff4d4d; 
+       width: 100%;
+       padding: 12px;
+       margin-top: 20px;
+       color: white;
+       font-weight: 800;
+       cursor: pointer;
+
+       }
+       .btn:hover{
+    background-color: #cc0000;
+    transform: scale( 1.03);
+       }
+       .heartitem{
+        font-size: 40px;
+        text-align: center;
+       animation: bounce 1.5s infinite;
+       }
+       @keyframes bounce{
+        0%,100%{
+
+            transform: scale(1);
+        }
+        50%{
+transform: scale(1.5);
+        }
+       }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heartitem">❤️ </div>
+        <h1>Blood Donation Form</h1>
+        <form action="">
+            <label for="">Your Name</label>
+            <input type="text" name="" id="" placeholder="Enter Your Name">
+        <label for="">Your Age</label>
+           <input type="number" name="" id="" placeholder="Enter Your Age">
+           <label for="">Blood Group</label>
+           <select name="" id="">
+            <option value="">Select</option>
+            <option value="">A+</option>
+            <option value="">A-</option>
+            <option value="">B+</option>
+            <option value="">B-</option>
+            <option value="">AB+</option>
+            <option value="">AB-</option>
+            <option value="">O+</option>
+            <option value="">O-</option>
+           </select>
+           <label for="">Date Of Birth</label>
+           <input type="date" name="" id="">
+           <br>
+           <label for="">Gender</label>
+           <input type="radio" name="Gender"> Male
+           <input type="radio" name="Gender"> Female
+           <br>
+           <input class="btn" type="submit" value="submit">
+           <input class="btn" type="reset"value="reset">
+          
+
+
+        </form>
+
+
+    </div>
+    
+</body>
+</html>
